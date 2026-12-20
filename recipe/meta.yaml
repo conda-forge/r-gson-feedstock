@@ -3,7 +3,7 @@
 
 package:
   name: r-gson
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 583c5bce81f7d551b3bf8bcdfe868a5347a6b91c32e599189b62c701ba2427a3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
